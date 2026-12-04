@@ -9,12 +9,8 @@
 > This is the visualization companion to my
 > [**E-Commerce Sales Analysis with SQL**](https://github.com/mihiritankar-tech/ecommerce-sales-sql-analysis) project. It uses the same dataset, and the dashboard KPIs match the SQL results.
 
-<!-- After building in Power BI, replace the image below with your real screenshots:
-![Executive Overview](images/page1_overview.png)
-![Product Performance](images/page2_products.png)
-![Customers & Operations](images/page3_customers.png)
--->
-![Dashboard](images/dashboard_mockup.png)
+![Dashboard design mockup](images/dashboard_mockup.png)
+*Dashboard design mockup. The data model and DAX measures in this repo are ready to load into Power BI Desktop.*
 
 ---
 
@@ -97,16 +93,15 @@ Every page can be filtered by **Year, Segment, Region and Channel**.
 4. **Cap discounts at 10%**, and prepare inventory for the **Q4 peak**.
 
 ## ▶️ How to Use
-- **View:** open `ecommerce_sales_dashboard.pbix` in [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free).
-- **Rebuild from scratch:** follow [`BUILD_GUIDE.md`](BUILD_GUIDE.md).
+- **Build it:** install [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free), load the CSVs from `data/`, and follow [`BUILD_GUIDE.md`](BUILD_GUIDE.md).
+- **DAX:** copy the measures from [`dax/measures.dax`](dax/measures.dax).
 
 ## 📁 Project Structure
 ```
 ├── data/                 # 4 CSV source tables
 ├── dax/measures.dax      # All DAX measures + Date table
-├── images/               # Dashboard screenshots
-├── BUILD_GUIDE.md        # Step-by-step build instructions
-└── ecommerce_sales_dashboard.pbix   # Power BI file
+├── images/               # Dashboard design mockup
+└── BUILD_GUIDE.md        # Step-by-step build instructions
 ```
 
 ---
